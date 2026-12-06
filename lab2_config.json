@@ -1,0 +1,6 @@
+{
+    "model": "gpt-5-nano",
+    "static_dir": ["corpora", "druid"],
+    "state_dir": ["lab2_output", "state"],
+    "output_dir": ["lab2_output"]
+}
